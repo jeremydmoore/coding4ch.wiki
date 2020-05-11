@@ -33,6 +33,9 @@ $ sudo xcode-select --install
 4. Quit Terminal
 
 
+
+***
+
 ## macOS 10.15.4 Catalina instructions
 ### 1. Install [XCode](https://apps.apple.com/us/app/xcode/id497799835?mt=12) from Apple's App Store
 1. Once you have installed XCode, open Terminal and accept the licenses by running the following (it will ask for your user's log-in password):
