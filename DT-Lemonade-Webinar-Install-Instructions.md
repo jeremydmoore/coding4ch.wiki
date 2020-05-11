@@ -12,6 +12,9 @@ All of the software to-be-installed below is either:
 
 This code is written for installation on macOS and has been tested on [[macOS 10.14.6 Mojave|https://github.com/jeremydmoore/coding4ch/wiki/DT-Lemonade-Webinar-Install-Instructions/_edit#macos-10146-mojave-instructions]] and [[macOS 10.15.4 Catalina|https://github.com/jeremydmoore/coding4ch/wiki/DT-Lemonade-Webinar-Install-Instructions/_edit#macos-10154-catalina-instructions]]. The assumption is that you do not have a development environment on your computer before beginning these steps (if you don't know what that means, then you're also good to go!); if you have previously installed or setup a development environment, then you may already completed these steps.
 
+
+***
+
 ## macOS 10.14.6 Mojave instructions
 ### 1. Install [XCode](https://developer.apple.com/xcode/)
 1. You will need to install XCode from the Apple's developer store as the version in the App Store no longer works on Mojave
