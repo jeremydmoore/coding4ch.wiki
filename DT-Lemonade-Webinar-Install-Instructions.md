@@ -17,14 +17,14 @@ This code is written for installation on macOS and has been tested on macOS 10.1
 1. You will need to install XCode from the Apple's developer store as the version in the App Store no longer works on Mojave
    - **Latest Mojave version: 11.3.1**
 
-2. Once you have installed XCode, open Terminal and accept the licenses by entering, it will ask for your password
+2. Once you have installed XCode, open Terminal and accept the licenses by running the following (it will ask for your user's log-in password):
 ```
 $ sudo xcodebuild -license
 ```
 3. Press the `space` key as you read through the agreement, then type `agree` at the prompt.
 
 ### 2. Install XCode Select
-1. Open Terminal and run the following, it will ask for your password
+1. Open Terminal and run the following (it may ask for your user's log-in password):
 ```
 $ sudo xcode-select --install
 ```
@@ -35,14 +35,14 @@ $ sudo xcode-select --install
 
 ## macOS 10.15.4 Catalina instructions
 ### 1. Install [XCode](https://apps.apple.com/us/app/xcode/id497799835?mt=12) from Apple's App Store
-1. Once you have installed XCode, open Terminal and accept the licenses
+1. Once you have installed XCode, open Terminal and accept the licenses by running the following (it will ask for your user's log-in password):
 ```
 % sudo xcodebuild -license
 ```
 Press the `space` key as you read through the agreement, then type `agree` at the prompt, and press `return`
 
 ### 2. Install XCode Select
-1. Still in Terminal, enter the following command
+1. Still in Terminal, enter the following (it may ask for your user's log-in password):
 ```
 % sudo xcode-select --install
 ```
