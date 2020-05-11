@@ -1,0 +1,32 @@
+Thank you for signing up for Part 4 of the DT Lemonade Coding for Cultural Heritage Presentation
+
+Please install Xcode and Xcode-Select before the presentation takes place so you are prepared to follow along and setup your Python development environment during the webinar.
+
+All of the software to-be-installed below is either:
+1. a commercial program included as part of macOS, but not installed by default
+1. an open source program
+
+### Prerequisites
+
+1. You have administrative access to your system
+
+This code is written for installation on macOS and has been tested on macOS 10.14.6 Mojave and macOS 10.15.4 Catalina. The assumption is that you do not have a development environment on your computer before beginning these steps (if you don't know what that means, then you're also good to go!)
+## macOS 10.14.6 Mojave instructions
+### 1. Install [XCode](https://developer.apple.com/xcode/)
+1. You will need to install XCode from the Apple's developer store as the version in the App Store no longer works on Mojave
+   - **Latest Mojave version: 11.3.1**
+
+2. Once you have installed XCode, open Terminal and accept the licenses by entering, it will ask for your password
+```
+$ sudo xcodebuild -license
+```
+3. Press the `space` key as you read through the agreement, then type `agree` at the prompt.
+
+### 2. Install XCode Select
+1. Open Terminal and run the following, it will ask for your password
+```
+$ sudo xcode-select --install
+```
+2. A pop-up should appear asking you to click `Install` to install the command-line tools
+3. When the software is installed you will receive a new pop-up that says so
+4. Quit Terminal
